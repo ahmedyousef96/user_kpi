@@ -115,7 +115,7 @@ def get_chart(data):
 	labels = []
 	values = []
 	for row in top_users:
-		full_name = frappe.db.get_value("User", row.user, "full_name") or row.user
+		full_name = frappe.db.get_value("User", row["user"], "full_name") or row["user"]
 		labels.append(full_name)
 		values.append(row.get("total_count", 0))
 

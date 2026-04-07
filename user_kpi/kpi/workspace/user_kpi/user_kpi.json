@@ -1,0 +1,79 @@
+{
+ "content": "[{\"id\":\"header_shortcuts\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\"><b>Shortcuts</b></span>\",\"col\":12}},{\"id\":\"sc_report\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"User KPI Summary\",\"col\":4}},{\"id\":\"sc_config\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"KPI Configuration\",\"col\":4}},{\"id\":\"header_reports\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\"><b>Reports &amp; Configuration</b></span>\",\"col\":12}},{\"id\":\"card_reports\",\"type\":\"card\",\"data\":{\"card_name\":\"KPI Reports & Config\",\"col\":4}}]",
+ "creation": "2026-04-07 10:00:00.000000",
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "for_user": "",
+ "hide_custom": 0,
+ "icon": "bar-chart",
+ "idx": 0,
+ "indicator_color": "blue",
+ "is_hidden": 0,
+ "label": "User KPI",
+ "links": [
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "KPI Reports & Config",
+   "link_count": 2,
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "User KPI Summary",
+   "link_count": 0,
+   "link_to": "User KPI Summary",
+   "link_type": "Report",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "KPI Configuration",
+   "link_count": 0,
+   "link_to": "KPI Configuration",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  }
+ ],
+ "modified": "2026-04-07 10:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "KPI",
+ "name": "User KPI",
+ "owner": "Administrator",
+ "parent_page": "",
+ "public": 1,
+ "quick_lists": [],
+ "roles": [
+  {
+   "role": "KPI Manager"
+  },
+  {
+   "role": "System Manager"
+  }
+ ],
+ "sequence_id": 28.0,
+ "shortcuts": [
+  {
+   "color": "Blue",
+   "doc_view": "List",
+   "label": "User KPI Summary",
+   "link_to": "User KPI Summary",
+   "report_ref_doctype": "User",
+   "type": "Report"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "KPI Configuration",
+   "link_to": "KPI Configuration",
+   "type": "DocType"
+  }
+ ],
+ "title": "User KPI"
+}
